@@ -1,0 +1,34 @@
+Quiz app
+Xurmatli ilmga tashna talabam, Sizdan quiz ilovasini bunyod etmoq talab qilinadi. Zero, ushbu ilova yaratish asnosida Siz o’zingizning bilimlaringizni mustahkamlash va JavaScriptning hali Siz bilishga ulgurmagan ajoyibotlarini o’zlashtirishingiz mening maqsadimdur.
+
+Bu topshiriq jamoaviy topshiriqdir. Har jamoada kamida 2 ta talaba bo’lmog’i darkor.
+
+Ilova shartlari
+https://opentdb.com/api.php?amount=10&category=21&difficulty=easy&type=multiple
+
+1.	Yuqoridagi apiga murojaat qilinganda, sizga 10 savol, har bir savol uchun to’g’ri javob va 3ta notog’ri javoblar keladi. 
+2.	Siz shundan foydalanib ekranga barcha savollarni birma-bir chiqaring va har bir savol uchun 4ta variant chiqaring. (huddi kahootga o’xshab)
+3.	Har bir savol ma’lum muddat (default: 10 sekund) davomida ko’rinib tursin. Muddat tugagach, to’g’ri javob ko’rsatilsin va o’yinchiga ball berilmasin. Muddat tugamasdan javob berilsa, 10 sekund kutib utirilmasin.
+4.	Foydalanuvchi muddat tugamasidan to’g’ri deb bilgan javobni tanlasin. 
+a.	To’g’ri tanlov tanlangan bo’lsa usha tanlov yashil rangga aylansin
+b.	Noto’g’ri variant tanlangan bo’lsa, tanlangan variant qizil rangda, to’g’ri javob esa yashil rangga aylansin
+c.	Next tugmasi bosilganda keyingi savolga o’tilsin
+5.	Barcha savollarga javob bergandan so’ng, foydalanuvchi umumiy natijasini hisoblang (har bir to’g’ri berilgan javob uchun ma’lum ball beriladi)
+6.	So’nggi natijaga asoslanib, bir quvnoq tekst ham chiqaring
+7.	Natija chiqqandan so’ng “Yana o’ynash” tugmasi bosilsa qaytattan API ga murojaat qilib qaytattan savollarni chiqaring
+8.	Eng yaxsi ko’rsatilgan 3ta natijani sahifangiz tepa burchagida ko’rsatib turing. Bu natijalar sahifa yopilib qaytattan ochilsa ham o’chib ketmasligi kerak.
+9.	Yangi sahifa yoki mavjud sahifani o’zida bir joy yarating. Uyerda o’yin sozlamalarini kiritish imkoniyatlarini chiqaring
+10.	Sozlamalarda quyidagilarni o’zgartirish mumkin bo’lsin
+a.	Savollar sonini (amount)
+b.	Qiyinlik darajasini (difficulty)
+c.	Savollar turini (category)
+	Categorylar ro’yhatini quyidagi linkdan olinadi
+https://opentdb.com/api_category.php
+d.	Savol ko’rinib turadigan muddatni uzunligini (select yordamida 5, 10, 20 sekund variantlarini chiqaring)
+11.	To’g’ri javobga beriladigan ball qiyinlik darajasi (difficulty) ga qarab quyidagicha o’zgarsin:
+a.	Easy  0.5 ball
+b.	Medium  1 ball
+c.	Hard  1.5 ball
+12.	Ushbu sozlamalarni o’zgartirib tugma bosilganda aynan shu sozlamalarga asoslangan holda API so’rov yuborib savollarni chiqaring.
+13.	O’yinning boshida “Ismingizni kiriting” degan sahifa chiqsin. Uyerda foydalanuvchi ismini kiritgandan keyingina o’yin sahifasiga o’tilsin. Va eng yaxshi natija ko’rsatilganda shu natijani qo’lga kiritgan oyinchining ismi ham chiqib tursin.
+14.	Ilova dizayni chiroyli va qulay bo’lsin. Dizayn uchun istalgan CSS frameworkdan foydalanish mumkin (Bootstrap, Tailwind va hokazo)
